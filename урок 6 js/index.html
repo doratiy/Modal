@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="style.css" rel="stylesheet" type="text/css"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal window</title>
+</head>
+<body>
+    <button class="modal_open">модальное окно</button>
+    <div class="container">
+        <div class="modal">
+            <div class="modal_header">
+                <span class="modal_log">модальное окно</span>
+                <img src="крест.png" class="modal_close" alt="закрыть"></img>
+            </div>
+            <form class="modal_form">
+                <input class="name" placeholder="Имя" type="text"></input>
+                <input class="surname" placeholder="Фамилия" type="text"></input>
+                <div class="modal_button_container">
+                    <button class="modal_submit" type="submit">отправить</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

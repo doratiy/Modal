@@ -1,0 +1,59 @@
+.modal {
+    visibility: hidden;
+    position: relative;
+    width: 400px;
+    height: 500px;
+    border: 2.5px solid black;
+    display: flex;
+    background-image: url("фон_рег.jpg");
+}
+
+.modal_form {
+    margin-left: 20px;
+    margin-top: 150px;
+    position:fixed;
+}
+
+.modal_header {
+    display: flex;
+    position: absolute;
+    right: 0;
+}
+
+.modal_button_container {
+    margin-top: 20px;
+}
+
+.active {
+    visibility: visible;
+}
+
+.modal_close {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial;
+}
+
+.modal_open {
+    padding: 2.5px;
+    border-radius: 1px;
+    border: 1px;
+    background-color: aquamarine;
+}
+
+.dark {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal_log {
+    position: relative;
+    margin-right: 100px;
+}
